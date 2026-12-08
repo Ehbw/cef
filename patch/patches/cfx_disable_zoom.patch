@@ -19,10 +19,10 @@ index 1a68ca92321945aa8e3f61755351f455f27cca73..a0d47270c24515410f0352351a02b1da
      {ui::VKEY_F3, ui::EF_NONE, IDC_FIND_NEXT},
      {ui::VKEY_F3, ui::EF_SHIFT_DOWN, IDC_FIND_PREVIOUS},
 diff --git content/browser/web_contents/web_contents_impl.cc content/browser/web_contents/web_contents_impl.cc
-index 223c3492d16999d1cfbf1d459ceff0035200c26b..2a34a50990ce01a91d35d9864c64aa121a107a06 100644
+index 2929663d2de53c73753b518a6ea36d68e4d55afa..1b4c34c5d62cababa0ef279623f63c240a7e3923 100644
 --- content/browser/web_contents/web_contents_impl.cc
 +++ content/browser/web_contents/web_contents_impl.cc
-@@ -4892,7 +4892,7 @@ bool WebContentsImpl::HandleKeyboardEvent(
+@@ -4917,7 +4917,7 @@ bool WebContentsImpl::HandleKeyboardEvent(
  bool WebContentsImpl::HandleWheelEvent(const blink::WebMouseWheelEvent& event) {
    OPTIONAL_TRACE_EVENT0(TRACE_DISABLED_BY_DEFAULT("content.verbose"),
                          "WebContentsImpl::HandleWheelEvent");

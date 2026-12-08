@@ -1,5 +1,5 @@
 diff --git third_party/blink/renderer/core/dom/element.cc third_party/blink/renderer/core/dom/element.cc
-index f0bdb80d524edce90ba1048b42173fd2723ba702..73bf0fc0f4a3b5a57f799c3ddbd5e2e97cceba62 100644
+index 10ea3db4c8986e523d27c2f1ec8dd066bbd1d4f7..6878047e5cc01709f3975651b7080c939be642cd 100644
 --- third_party/blink/renderer/core/dom/element.cc
 +++ third_party/blink/renderer/core/dom/element.cc
 @@ -599,21 +599,6 @@ void EnqueueAutofocus(Element& element) {
